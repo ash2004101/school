@@ -1,0 +1,6 @@
+{
+  "name": "Bharathi Matriculation School",
+  "description": "The official web portal of Bharathi Matric. Hr. Sec. School, Vijayamangalam. Discover facilities, academic excellence, gallery, and admissions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
